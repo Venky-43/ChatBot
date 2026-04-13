@@ -1,0 +1,17 @@
+# Core Vanna 2.0 with Gemini + SQLite support
+vanna[gemini,sqlite]>=2.0.0
+
+# API framework
+fastapi
+uvicorn[standard]
+
+# Data handling + charts
+plotly
+pandas
+
+# LLM provider
+google-genai
+
+# Utils
+python-dotenv
+pydantic>=2.0
